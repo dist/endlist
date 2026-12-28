@@ -1,0 +1,45 @@
+;; Lists name a route through shared topics. Entries stay with their topic.
+{:lists
+ [{:id "film" :title "Inside a film" :topics ["last-light" "selective-undo" "return-point" "edit-history"]}
+  {:id "code" :title "Inside a program" :topics ["rose-window" "selective-undo" "edit-history" "return-point"]}]
+
+ :topics
+ [{:id "last-light"
+   :title "Last Light"
+   :question "What should stay put when you turn a lake right side up?"
+   :notes [{:by "Film editor" :body "The lake is upside down. Flip it back. The title still reads Last Light, and the cut still opens at 00:07.500. Those were separate decisions."}
+           {:by "Viewer" :body "I want to keep both cuts long enough to watch the reflection change. Give me a way back to the frame where they differ."}]
+   :links ["selective-undo" "return-point"]
+   :source {:label "Try the two cuts in THE" :url "https://dist.net/the/reversible/"}}
+
+  {:id "rose-window"
+   :title "The rose window"
+   :question "Can you keep a new color when you change your mind about the shape?"
+   :notes [{:by "Programmer" :body "Start with twelve petals. Reduce them to eight, then change the hue from 218 to 32. Restore the twelve petals. The new color should survive."}
+           {:by "Reader" :body "I can see the petals in the drawing. Show me the expression that made them so I can trace the picture back to the program."}]
+   :links ["selective-undo" "edit-history"]
+   :source {:label "Read about Rite Table" :url "https://github.com/dist#the--the-human-experience"}}
+
+  {:id "selective-undo"
+   :title "Selective undo"
+   :question "How do you take back just one decision?"
+   :notes [{:by "Film editor" :body "Keep the title and the timing. Reverse only the change to the picture. I can compare both cuts without rebuilding the second one from scratch."}
+           {:by "Programmer" :body "Petal count and hue are independent. But if two changes touch the same number, reversing the first could invent a value I never wrote. That’s when the editor should ask."}]
+   :links ["edit-history" "rose-window"]
+   :source {:label "Follow the selective undo study" :url "https://github.com/dist/development/issues/2"}}
+
+  {:id "return-point"
+   :title "A place to return to"
+   :question "Where were you before you followed that link?"
+   :notes [{:by "Viewer" :body "Mark a moment at 0:05. Look up the sunset, then return. The useful test is whether the film lands on the moment you picked."}
+           {:by "Reader" :body "Two different lists can lead to this page. Keeping the list in the address lets me return to the same place in the same reading order."}]
+   :links ["last-light" "rose-window"]
+   :source {:label "Mark a moment on the canvas" :url "https://dist.net/the/canvas/"}}
+
+  {:id "edit-history"
+   :title "A record of changes"
+   :question "What does a project need to remember?"
+   :notes [{:by "Programmer" :body "Save a starting point and the changes in order. Rebuild an earlier version from that record and check it against what the author saw."}
+           {:by "Film editor" :body "Looking at yesterday’s cut should leave today’s timeline alone. Restoring the old picture is a new edit worth keeping."}]
+   :links ["selective-undo" "return-point"]
+   :source {:label "Read the storage study" :url "https://dist.net/the/reversible/storage/"}}]}

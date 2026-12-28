@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 218" role="img" aria-labelledby="title desc">
+<title id="title">Endlist • Two paths through THE</title>
+<desc id="desc">Last Light and the rose window lead to the same selective undo topic. The film path continues to a return point. The code path continues to edit history.</desc>
+<rect width="880" height="218" rx="14" fill="#17152b"/>
+<g fill="none" stroke-width="2.7">
+<path d="M54 61H220C292 61 298 109 357 109H524C589 109 588 61 656 61H820" stroke="#bda9ff"/>
+<path d="M54 157H220C292 157 298 109 357 109H524C589 109 588 157 656 157H820" stroke="#ffbd98"/>
+</g>
+<g fill="#bda9ff">
+<circle cx="54" cy="61" r="6"/><circle cx="820" cy="61" r="6"/><path d="M270 65l13 13-18 1z M607 68l19 1-13 13z"/>
+</g>
+<g fill="#ffbd98">
+<circle cx="54" cy="157" r="6"/><circle cx="820" cy="157" r="6"/><path d="M270 153l13-13-18-1z M607 150l19-1-13-13z"/>
+</g>
+<rect x="330" y="70" width="220" height="78" rx="39" fill="#eee9ff"/>
+<g font-family="Georgia,serif" font-size="24" fill="#fcfaf5">
+<text x="52" y="45">Last Light</text><text x="52" y="141">The rose window</text>
+<text x="440" y="117" text-anchor="middle" fill="#271948">Selective undo</text>
+<text x="820" y="45" text-anchor="end">Return point</text>
+<text x="820" y="141" text-anchor="end">Edit history</text>
+</g>
+<g font-family="monospace" font-size="12" letter-spacing="2">
+<text x="51" y="87" fill="#bda9ff">FILM</text><text x="51" y="184" fill="#ffbd98">CODE</text></g>
+</svg>
