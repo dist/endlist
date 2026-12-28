@@ -2,6 +2,8 @@
 
 **Endlessly configurable lists, exposed through endpoints.**
 
+[Watch the 22-second reel](https://www.youtube.com/shorts/yrkMxiecfCM) · [Download the MP4 and cover](https://github.com/dist/endlist/releases/tag/endlist-reel-01)
+
 A film editor wants to undo a flipped picture and keep a title. A programmer wants to restore twelve petals and keep a new color. They’re asking the same question. How do you take back just one decision?
 
 [![Two reading paths meet at Selective undo before continuing to different topics.](example/paths.svg)](example/library.edn)
