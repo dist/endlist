@@ -1,0 +1,13 @@
+{:lists [{:id "model" :title "Model" :topics ["weights" "gain"]}
+         {:id "circuit" :title "Circuit" :topics ["gain" "weights"]}]
+ :topics
+ [{:id "weights" :title "Two weights"
+   :question "How does a learned weight become a setting?"
+   :notes [{:by "Model" :body "Learn two coefficients on a training grid."}
+           {:by "Circuit" :body "Round each coefficient to one of 64 conductance settings."}]
+   :links ["gain"]}
+  {:id "gain" :title "Gain error"
+   :question "Can feedback correct the mismatch?"
+   :notes [{:by "Model" :body "Refit the weights from simulated output and score on held-out inputs."}
+           {:by "Circuit" :body "Compare the new codes with a separate gain measurement on each channel."}]
+   :links ["weights"]}]}

@@ -12,6 +12,10 @@ Endlist gives that question one address, [two perspectives](example/library.edn)
 
 [Run the reader](#run-the-reader) · [Change a list](#change-a-list) · [REST](#rest) · [MCP](#mcp) · [DIST development](https://github.com/dist/development)
 
+## Bring your own project
+
+In [Fame](https://github.com/dist/development/blob/main/docs/project/FAME.md), Freddy’s mic moves from first in the shot list to second in the code list. The frame stays at 60. Try the [project examples](example/projects/README.md) with an animation, a circuit and a starter you can edit.
+
 ## Run the reader
 
 Use Node.js 22.12 or newer and npm. The example works locally. It needs no account, database or API key.

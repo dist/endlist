@@ -1,0 +1,14 @@
+;; Replace the example with a decision from your project. Keep IDs stable.
+{:lists [{:id "story" :title "Story" :topics ["opening" "timing"]}
+         {:id "rules" :title "Rules" :topics ["timing" "opening"]}]
+ :topics
+ [{:id "opening" :title "First scene"
+   :question "Where does the story start?"
+   :notes [{:by "Story" :body "Start with the reflection on the lake."}
+           {:by "Rules" :body "Read the opening mark in milliseconds."}]
+   :links ["timing"]}
+  {:id "timing" :title "Opening mark"
+   :question "When does the title appear?"
+   :notes [{:by "Story" :body "Show the title half a second before the boat appears."}
+           {:by "Rules" :body "Subtract 500 from the 8000 ms cue."}]
+   :links ["opening"]}]}

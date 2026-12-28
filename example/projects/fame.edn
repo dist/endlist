@@ -1,0 +1,18 @@
+{:lists [{:id "film" :title "Shot" :topics ["mic-drop" "rebound" "camera"]}
+         {:id "code" :title "Code" :topics ["rebound" "mic-drop" "camera"]}]
+ :topics
+ [{:id "mic-drop" :title "Freddy’s mic"
+   :question "What made the mic jump?"
+   :notes [{:by "Shot" :body "Pause at frame 60. Switch to Code to find the rule behind this shot."}
+           {:by "Code" :body "The shot samples a 10 m drop. Change bounce and watch this same frame redraw."}]
+   :links ["rebound" "camera"]}
+  {:id "rebound" :title "Bounce"
+   :question "Can I undo just the bounce?"
+   :notes [{:by "Shot" :body "Try 80%, then turn the camera. Undo bounce to bring the mic back down."}
+           {:by "Code" :body "Bounce sets the fraction of vertical speed kept on impact. Undo changes only this number."}]
+   :links ["mic-drop"]}
+  {:id "camera" :title "Angle"
+   :question "What stays put?"
+   :notes [{:by "Shot" :body "Look at the grille and the floor. They stay turned when you undo the bounce."}
+           {:by "Code" :body "The camera projects the same motion from a different angle. It has its own edit history."}]
+   :links ["mic-drop" "rebound"]}]}
